@@ -1,7 +1,7 @@
 'use strict';
 
 const RELEASE_URL = 'https://github.com/noqter/QUANT/releases/tag/v1.20.0';
-const CATALOG_URL = '../ui/en.json';
+const CATALOG_URL = './ui/en.json';
 const CATEGORY_NAMES = {
   all: 'All tools',
   media: 'Recording & media',
@@ -990,7 +990,7 @@ function rustWordCount(text) {
 
 async function loadWasm(file, onReady) {
   try {
-    const response = await fetch(`wasm/${file}`);
+    const response = await fetch(`./web/wasm/${file}`);
     if (!response.ok) return;
     const bytes = await response.arrayBuffer();
     const result = await WebAssembly.instantiate(bytes, {});
@@ -1070,7 +1070,7 @@ async function init() {
     state.tools = tools;
     state.filter = 'all';
     render();
-    const moduleResponse = await fetch('wasm/modules.json');
+    const moduleResponse = await fetch('./web/wasm/modules.json');
     const modules = moduleResponse.ok ? await moduleResponse.json() : {};
     if (modules.rust === 'quant-rust.wasm') {
       loadWasm(modules.rust, instance => {
@@ -1097,7 +1097,7 @@ async function init() {
     if (toolId && AVAILABLE.has(toolId)) openTool(toolId);
   } catch (error) {
     content.innerHTML = `<div class="empty-state"><strong>Couldn't load QUANT's tool catalog</strong>
-      <p>${escapeHtml(error.message)} Start a local web server from the repository root and open <code>/web/</code>.</p></div>`;
+      <p>${escapeHtml(error.message)} Start a local web server from the repository root and open <code>/</code>.</p></div>`;
   }
 }
 

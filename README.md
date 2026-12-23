@@ -101,7 +101,7 @@ Some tools depend on Windows media features, drivers or external services.
 
 ## Web port
 
-A browser-first version is available in [web](web/). It runs supported text,
+A browser-first version is available at [the web root](index.html). It runs supported text,
 calculation, colour and image utilities locally, and labels desktop-only tools
 with a link to the [full QUANT v1.20.0 release](https://github.com/noqter/QUANT/releases/tag/v1.20.0).
 See the [web port guide](web/README.md) to run it and build its optional Rust

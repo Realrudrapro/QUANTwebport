@@ -12,9 +12,9 @@ From the repository root, start any static file server, for example:
 python -m http.server 8000
 ```
 
-Open <http://localhost:8000/web/>. The server must also serve the repository's
-`ui` directory because the web app reads its tool catalogue from `ui/en.json`.
-Do not open `index.html` directly as a `file://` URL.
+Open <http://localhost:8000/>. The server serves the root `index.html` and reads
+the tool catalogue from `ui/en.json`. Do not open `index.html` directly as a
+`file://` URL.
 
 ## Build the optional WebAssembly modules
 
