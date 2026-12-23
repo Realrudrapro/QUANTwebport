@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101114">
+    <meta name="description" content="QUANT is a collection of useful tools, right in your browser.">
+    <title>QUANT — tools for everything</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" id="sidebar">
+        <a class="brand" href="./" aria-label="QUANT home">
+          <span class="brand-mark">Q</span><span>QUANT</span>
+          <span class="brand-tag">WEB</span>
+        </a>
+        <button class="mobile-close icon-button" id="closeSidebar" aria-label="Close menu">×</button>
+        <div class="sidebar-label">WORKSPACE</div>
+        <nav class="primary-nav" id="primaryNav" aria-label="Main navigation">
+          <button class="nav-item active" data-view="all"><span class="nav-icon">⌂</span> All tools <span class="nav-count" id="allCount"></span></button>
+          <button class="nav-item" data-view="favorites"><span class="nav-icon">☆</span> Favorites <span class="nav-count" id="favoriteCount">0</span></button>
+        </nav>
+        <div class="sidebar-label category-label">CATEGORIES</div>
+        <nav class="category-nav" id="categoryNav" aria-label="Tool categories"></nav>
+        <div class="sidebar-bottom">
+          <div class="wasm-indicator"><span class="status-dot"></span><span id="wasmStatus">Browser tools ready</span></div>
+          <a class="desktop-link" href="https://github.com/noqter/QUANT/releases/tag/v1.20.0" target="_blank" rel="noopener noreferrer">
+            <span class="desktop-icon">↗</span><span><strong>Need the full version?</strong><small>Get QUANT for Windows</small></span>
+          </a>
+          <div class="sidebar-foot">Free by choice.</div>
+        </div>
+      </aside>
+      <div class="sidebar-scrim" id="sidebarScrim"></div>
+
+      <main class="main">
+        <header class="topbar">
+          <button class="icon-button mobile-menu" id="openSidebar" aria-label="Open menu">☰</button>
+          <div class="breadcrumbs"><span>Workspace</span><span class="crumb-sep">/</span><strong id="currentView">All tools</strong></div>
+          <label class="search-wrap" for="toolSearch">
+            <span class="search-icon">⌕</span>
+            <input id="toolSearch" type="search" placeholder="Search anything..." autocomplete="off">
+            <kbd>⌘ K</kbd>
+          </label>
+          <a class="top-release" href="https://github.com/noqter/QUANT/releases/tag/v1.20.0" target="_blank" rel="noopener noreferrer">Full version <span>↗</span></a>
+        </header>
+
+        <section class="content" id="content" aria-live="polite">
+          <div class="loading-state"><span class="spinner"></span> Loading your workspace…</div>
+        </section>
+        <footer class="footer"><span>QUANT WEB</span><span>Private by design · your files stay on this device</span></footer>
+      </main>
+    </div>
+    <noscript><p class="noscript">QUANT Web needs JavaScript enabled to run browser tools.</p></noscript>
+  </body>
+</html>

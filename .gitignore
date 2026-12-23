@@ -1,6 +1,7 @@
 /target/
 /dist/
 /gen/
+web/wasm/quant-cpp.wasm
 /GitHub-QUANT.cmd
 /tools/*
 !/tools/*-LICENSE.txt

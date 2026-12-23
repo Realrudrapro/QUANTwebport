@@ -99,6 +99,14 @@ The [Windows build guide](docs/build.md) covers compilation, testing and packagi
 
 Some tools depend on Windows media features, drivers or external services.
 
+## Web port
+
+A browser-first version is available in [web](web/). It runs supported text,
+calculation, colour and image utilities locally, and labels desktop-only tools
+with a link to the [full QUANT v1.20.0 release](https://github.com/noqter/QUANT/releases/tag/v1.20.0).
+See the [web port guide](web/README.md) to run it and build its optional Rust
+and C++ WebAssembly modules.
+
 ---
 
 <p align="center"><a href="https://github.com/topics/windows-tools">#windows-tools</a> &nbsp; <a href="https://github.com/topics/screen-recorder">#screen-recorder</a> &nbsp; <a href="https://github.com/topics/game-clips">#game-clips</a> &nbsp; <a href="https://github.com/topics/ocr">#ocr</a> &nbsp; <a href="https://github.com/topics/screen-translator">#screen-translator</a> &nbsp; <a href="https://github.com/topics/audio-mixer">#audio-mixer</a> &nbsp; <a href="https://github.com/topics/video-converter">#video-converter</a> &nbsp; <a href="https://github.com/topics/disk-space-analyzer">#disk-space-analyzer</a></p>
