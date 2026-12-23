@@ -2,54 +2,84 @@
 
 ### QUANT, brought to the browser.
 
-QUANTwebport is the web port of [QUANT](https://github.com/noqter/QUANT).
+QUANTwebport is a web port of [QUANT](https://github.com/noqter/QUANT), bringing its collection of utilities and tools to the browser.
 
-Bringing QUANT's collection of utilities and tools to the browser, QUANTwebport makes everyday tasks accessible through a website without requiring a desktop installation.
+Explore tools, browse categories, search for utilities, and access supported functionality directly through the website.
 
 **[Visit QUANTwebport](https://realrudrapro.github.io/QUANTwebport/)**
 
 ---
 
-## What is QUANTwebport?
+## About
 
 QUANTwebport brings the QUANT experience to the web.
 
-Browse tools, explore categories, search for specific utilities, and use supported features directly from your browser.
+The project adapts the original desktop application's tools for browser use, making supported functionality accessible without requiring users to install the Windows application.
 
-The website is designed to make finding and using tools straightforward.
+QUANTwebport is designed as a website rather than a separate desktop application. It is hosted on GitHub Pages and can be accessed directly through a modern web browser.
 
 ## Features
 
-- **Tool Library** — Explore QUANT's collection of utilities.
-- **Search** — Find tools without digging through categories.
-- **Categories** — Browse tools by their purpose.
-- **Browser Support** — Use browser-compatible tools directly on the website.
-- **Desktop Support** — Tools requiring Windows functionality are identified as desktop-only.
-- **QUANT Download** — Get the full Windows application when a tool requires desktop functionality.
+### Tool Discovery
 
-## Browser Experience
+- **Tool Library:** Explore QUANT's collection of utilities.
+- **Search:** Find specific tools quickly.
+- **Categories:** Browse tools organized by functionality.
+- **Workspace:** Access tools through a centralized interface.
 
-Not every desktop feature can be brought directly into a browser.
+### Browser-based Tools
 
-QUANTwebport identifies desktop-only tools and explains when the Windows version is required, offering a download option for the original application.
+QUANTwebport provides tools that run directly in the browser.
 
-No confusing errors or pretending a feature is available when it isn't.
+Supported functionality is accessible through the website without requiring a separate desktop installation.
+
+### Desktop-only Tools
+
+Not every QUANT feature can operate within a browser environment.
+
+QUANTwebport identifies tools that require desktop functionality and informs users when the Windows application is necessary.
+
+When a tool is desktop-only, users are offered an option to download the full QUANT application.
+
+This allows users to understand the availability of each tool without encountering misleading functionality.
 
 ## Privacy
 
-Supported local-processing tools handle files directly on your device.
+Your files stay on your device when using tools that support local processing.
 
-Your files stay on your device when using those tools.
+Supported local operations process files directly within the browser rather than uploading them to an external server.
 
-## Website
+## Availability
 
-**[https://realrudrapro.github.io/QUANTwebport/](https://realrudrapro.github.io/QUANTwebport/)**
+QUANTwebport is hosted on GitHub Pages.
 
-## Credits
+**Website:** [realrudrapro.github.io/QUANTwebport](https://realrudrapro.github.io/QUANTwebport/)
 
-QUANTwebport is a web port of [QUANT](https://github.com/noqter/QUANT).
+The original QUANT desktop application is available separately for Windows.
 
-Credit goes to the original QUANT developers and contributors.
+## Original Project
+
+QUANTwebport is a web port of the original [QUANT](https://github.com/noqter/QUANT) project.
+
+Original developer: [noqter](https://github.com/noqter)
+
+Thank you to the original developer and contributors for creating QUANT.
+
+## Developer
+
+QUANTwebport is developed and maintained by **RealRudra Productions**.
+
+GitHub: [@Realrudrapro](https://github.com/Realrudrapro)
+
+## Contributing
+
+Suggestions, bug reports, and contributions are welcome.
+
+If you encounter an issue or have an idea for improving QUANTwebport, feel free to open an issue or submit a pull request.
+
+## Security
+
+For security-related concerns, please refer to [SECURITY.md](SECURITY.md).
 
 ## License
 
@@ -57,6 +87,3 @@ See [LICENSE](LICENSE) for licensing information.
 
 ---
 
-**QUANTwebport**
-
-*Free by choice.*
